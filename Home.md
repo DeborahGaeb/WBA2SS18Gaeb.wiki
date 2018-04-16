@@ -3,5 +3,5 @@
 
 von Deborah Gäb 
 
-## Projekt zu 
+## Projekt zu Horselife eine Anwendung für Pferdefreunde
 
