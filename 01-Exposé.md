@@ -19,10 +19,9 @@ Es wird auch ein Prüfungs- und [Leistungsklasse](https://github.com/DeborahGaeb
 
 ## Architektur und verteilte Anwendungslogik
 Es wird auf eine Dienstgeber- Dienstnutzer- Architektur mit REST hinauslaufen. Auf dem Dienstgeber befindet sich die Datenbank für die User (Reiter, Vereine, Trainier, Reiterhöfe, etc. ) und der Matching Algorithmus für die Suche nach dem passenden Stall, Schule und  sein. Das Matching wird aus verschiedenen Punkte, wie Haltungsform, die Trainingsmöglichkeiten, Versorgung und die Wichtigkeit dieser Punkte. Durch einen Abgleich mit den Datenbankdaten soll eine gute Vorschläge für Reiterhof gefunden werden. 
-Auch dem Dienstnutzer werden die Veranstaltungen und die Logik für das Abonnieren, sowie der Prüfungs- und Leistungsklassenberechner.
+Auch dem Dienstnutzer werden die Veranstaltungen und die Logik für das Abonnieren, sowie der Prüfungs- und Leistungsklassenberechner. Es wird auch ein Kostenberechner implementiert werden, dieses solle die Kosten die für das Pferd entstehen, berechnen. Dabei kann relativ individuell berechnet werden was das eigene Pferd und die Art der Unterkunft.  
  
 ### Welche APIs können wie genutzt werden?
 Es werden die APIs für Soziale Medien, wie (Instagram, Twitter und Facebook) genutzt, damit sich die Reitschule, Reiterhöfer, und Gestüte bestmöglich präsentieren können. Um die Entfernung zwischen dem Stall und dem Wohnort zu ermitteln, wird die APIs OpenMap genutzt. 
 
 ![Abbildung 1 Dienstgeber und Dienstnehmer Architektur mit der externen Webservice und asynchroner und synchroner Datenübertragung. ](https://github.com/DeborahGaeb/WBA2SS18Gaeb/blob/master/pic/RestarchitekturModellWBA2.png?raw=true)
-
