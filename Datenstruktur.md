@@ -1,0 +1,5 @@
+# Datenstruktur
+
+## Server
+
+## Client
