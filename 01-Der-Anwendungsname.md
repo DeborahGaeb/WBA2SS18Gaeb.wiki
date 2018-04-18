@@ -1,0 +1,3 @@
+# Der Anwendungsname
+
+Der Name des Systems ist Horselife. Dieser besteht aus den zwei englischen Wörtern Horse, welches auf Deutsch Pferd bedeutet und life was Leben bedeutet. Der Name bedeutet die Pferdeleben, es steht für Leben und die Liebe die wir Reiter zu und mit unseren Pferden haben. Die Reiter wollen das es ihrem Pferd gut geht. Dazu hört eine artgerechte Haltung, viel Bewegung, genügend Futter und Wasser, eine saubere Box und ein sauberer Paddock und passendes Lederzeug.
