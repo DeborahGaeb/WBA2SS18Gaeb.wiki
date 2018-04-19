@@ -43,7 +43,12 @@ Der Wichtigkeitsfakor kann in drei Stufen werden in Muss dieses sollte auf jeden
 
 ## Client - Anwendungslogik
 
-Die Anwendungslogik besteht aus zwei verschiedenen Punkte der erste Punkt 
+Die Anwendungslogik besteht aus zwei verschiedenen Punkte der erste Punkt besteht dem Rechner welche Kosten das Pferd monatlich kostet. 
+
+### Kostenrechner
+Die Kosten bestehen aus den Besuch beim Schmied, Stallmiete, Impfungen, Wurmkur, Zahnarzt, Reitunterricht, Futter, Zusatzfutter, Haftpflichtversicherung und Tierarzt/ Tierkrankenversichung. Dieses wird in der nun folgenden Tabelle berechnet. Die Kosten werden auf ein Jahr hochgerechnet und durch 12 Monate geteilt. 
+
+Die Stallmiete wird monatlich fällig und soll selbstständig eingetragen werden. Beim dem Hufschmied soll zwischen den drei Möglichkeiten auswuchten, beschlagen und Korrektur beschlagen ausgewählt wird. Bei Impfungen kann unterschieden zwischen Turnierpferde und Freizeitpferde unterschieden. Turnierpferde benötigen neben Tollwut, Tetanus und auch eine Influenza Impfung. Unter Futter versteht man Raufaserfutter und Kraftfutter. Zusatzfutter sind Leckerli, Nahrungsergänzungsmittel (Zink, Eisen, Magnesium, Vitamine), Saftfutter (Möhren, Äpfel, Gras) und Müsli. Reitunterricht ist ein individueller Kostenfaktor, je nach Stall und Trainer kann es zwischen 12,5 und 50 Euro im Monat kosten. Die Haftpflichtversichtung sollte abgeschlossen werden um die Halter bei Unfälle vor höhen Schäden zu schützen. Die Tierarztkosten sollten im Vorfeld gespart werden um teuer Rechnungen abfangen zu können. Die Pferdekrankenversicherung kann monatlich oder jährlich gezahlt werden. 
 
 | Kosten                          | wöchentlich | alle 2 Wochen | monatlich | 6 Wochen | 1/4 jährlich | halb jährlich | jährlich | Gesamt |
 |---------------------------------|-------------|---------------|-----------|----------|--------------|---------------|----------|--------|
@@ -58,3 +63,5 @@ Die Anwendungslogik besteht aus zwei verschiedenen Punkte der erste Punkt
 | Haftplichversicherung           |             |               |           |          |              |               |          |        |
 | Tierarzt/ Tierkrankenversichung |             |               |           |          |              |               |          |        |
 | monatlich Gesamt                |             |               |           |          |              |               |          |        |
+
+### Leistungsklassen- und Prüfungsrechner
