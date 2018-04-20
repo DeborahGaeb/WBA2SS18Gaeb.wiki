@@ -1,4 +1,3 @@
-# Auswahl der Programmiersprache
 Bei den Programmiersprachen musste jeweils eine für den Server und den Client ausgewählt werden. 
 
 ## Programmiersprache für den Server
