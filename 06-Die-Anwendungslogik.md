@@ -5,7 +5,7 @@ Die Anwendungslogik auf dem Server ist ein Matching Algorithmus. Die Logik auf d
 
 ![Formal für den Matching Algorithmus ](https://github.com/DeborahGaeb/WBA2SS18Gaeb/blob/master/pic/Formel_Matisch.png)
 
-Um die Minimale Boxengröße zu berechnen ist die Widerisshöhe des Pferdes wichtig.![Berechnung für die minimale Boxengröße in der Pferdehaltung[[4 Seite 39]](https://github.com/DeborahGaeb/WBA2SS18Gaeb/wiki/Literaturverzeichnis)](https://github.com/DeborahGaeb/WBA2SS18Gaeb/blob/master/pic/Minimale%20Boxengröße.png)
+Um die Minimale Boxengröße zu berechnen ist die Widerisshöhe des Pferdes wichtig.![Berechnung für die minimale Boxengröße in der Pferdehaltung[[4 Seite 39]](https://github.com/DeborahGaeb/WBA2SS18Gaeb/wiki/Literaturverzeichnis)](https://github.com/DeborahGaeb/WBA2SS18Gaeb/blob/master/pic/Minimale_Boxengröße.png?raw=true)
 
 Diese Parameter gehören verschiedenen Kategorien an: 
 **Trainings- und Bewegungsmöglichkeiten**
