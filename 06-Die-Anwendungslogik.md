@@ -1,4 +1,4 @@
-Die Anwendungslogik  einer Anwendung beschreibt die konkrete Verknüpfung von Bausteinen zu einer Anwendung. Sie schreibt also die Aufrufreihenfolge der einzelnen Bausteine sowie die Parameterübergabe innerhalb der Anwendung vor.
+Die Anwendungslogik beschreibt die konkrete Verknüpfung von Bausteinen zu einer Anwendung. Sie schreibt also die Aufrufreihenfolge der einzelnen Bausteine sowie die Parameterübergabe innerhalb der Anwendung vor.
 
 ## Server - Anwendungslogik
 Die Anwendungslogik auf dem Server ist ein Matching Algorithmus. Die Logik auf dem Server überprüft als erstes, ob das Pferd überhaupt auf dem Hof gehalten werden kann, dieses hängt mit dem Geschlecht (Stute, Wallach oder Hengst), der Pferdegröße und Haltungsform. Sollte die Suche erfolgreich sein, werden danach die Wünsche des Users mit dem Angaben der Reiterhöfe Abgeglichen. 
@@ -7,7 +7,8 @@ Die Anwendungslogik auf dem Server ist ein Matching Algorithmus. Die Logik auf d
 
 Um die Minimale Boxengröße zu berechnen ist die Widerisshöhe des Pferdes wichtig.![Berechnung für die minimale Boxengröße in der Pferdehaltung[[4 Seite 39]](https://github.com/DeborahGaeb/WBA2SS18Gaeb/wiki/Literaturverzeichnis)](https://github.com/DeborahGaeb/WBA2SS18Gaeb/blob/master/pic/Minimale_Boxengröße.png?raw=true)
 
-Diese Parameter gehören verschiedenen Kategorien an: 
+Diese Parameter gehören verschiedenen Kategorien an:
+
 **Trainings- und Bewegungsmöglichkeiten**
 * Reithalle
 * Weide, Koppel
@@ -65,3 +66,6 @@ Die Stallmiete wird monatlich fällig und soll selbstständig eingetragen werden
 | monatlich Gesamt                |             |               |           |          |              |               |          |        |
 
 ### Leistungsklassen- und Prüfungsrechner
+Der Leistungsklassen- und Prüfungsrechner fragt erst ab, ob und welche Prüfungen vorliegen und in welche Klasse der Reiter starten will. Draus wird ermittelt welche Leistungsnachweise in welcher Form vorgelegt werden müssen. Diese können Reitabzeichen, Sachkunde Nachweise oder Turniererfolge sein. Es können aber auch Reitsport fremde Leistungen sein, wie beispielsweise ein polizeiliches Führungszeugnis oder eine Erste Hilfe Schein. Des Weiteren wird berechnet wie lange im besten Fall dauert diese Leistungen erbracht zu haben und wie hoch die Kostet dafür **ungefähr** sind.
+
+Kurz gesagt der Leistungsklassen- und Prüfungsrechner berechnet: Aus den Angaben ich habe und ich will, den Weg, die Dauer und die Kosten. 
