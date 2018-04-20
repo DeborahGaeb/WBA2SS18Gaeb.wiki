@@ -1,4 +1,4 @@
-# Anwendungslogik
+Die Anwendungslogik  einer Anwendung beschreibt die konkrete Verknüpfung von Bausteinen zu einer Anwendung. Sie schreibt also die Aufrufreihenfolge der einzelnen Bausteine sowie die Parameterübergabe innerhalb der Anwendung vor.
 
 ## Server - Anwendungslogik
 Die Anwendungslogik auf dem Server ist ein Matching Algorithmus. Die Logik auf dem Server überprüft als erstes, ob das Pferd überhaupt auf dem Hof gehalten werden kann, dieses hängt mit dem Geschlecht (Stute, Wallach oder Hengst), der Pferdegröße und Haltungsform. Sollte die Suche erfolgreich sein, werden danach die Wünsche des Users mit dem Angaben der Reiterhöfe Abgeglichen. 
