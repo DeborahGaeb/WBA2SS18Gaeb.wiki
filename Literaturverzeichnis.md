@@ -7,3 +7,10 @@
 [3] Wolf, Jürgen. 2009. C von A bis Z Das umfassende Handbuch. 3., aktualisierte und erweiterte Auflage. Bonn : Rheinwerk Computing, 2009. 978-3-8362-1411-7
 
 [4] von Neumann-Cosel, Isabelle, Deutschen Reiterliche Vereinigung e. V. (FN), 2017, Basispass Pferdekunde Basiswissen für jeden Pferdefreund., 14. Auflagen, Warendorf, FNVerlag, 978-3-88542-797-1 
+
+[5] Deutsche Reiterliche Vereinigung FN, Reitabzeichen - Reiten lernen in kleinen Schritten., Reiterliche Vereinigung e. V., nach der APO 2014 https://github.com/DeborahGaeb/WBA2SS18Gaeb/blob/master/Merkblätter_Brochüren_der_Deutschen_Reiterlichenvereinigung/Reitabzeichen_Oktober_2016.pdf
+
+[6] Deutsche Reiterliche Vereinigung FN, Trainer Reiten, Reiterliche Vereinigung e. V., nach der APO 2014, https://github.com/DeborahGaeb/WBA2SS18Gaeb/blob/master/Merkblätter_Brochüren_der_Deutschen_Reiterlichenvereinigung/Trainer_Reiten_2016.pdf
+
+[7] Deutsche Reiterliche Vereinigung FN, Longierabzeichen - Longieren lernen in kleinen Schritten., Reiterliche Vereinigung e. V., nach der APO 2014 https://github.com/DeborahGaeb/WBA2SS18Gaeb/blob/master/Merkblätter_Brochüren_der_Deutschen_Reiterlichenvereinigung/Broschuere_Longierabzeichen_2014.pdf
+
