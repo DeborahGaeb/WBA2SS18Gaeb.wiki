@@ -18,4 +18,4 @@ Auf dem Server werden die Daten der Reitställe und der Reiter gespeichert. Dies
 ![Datenstruktur Reiter](https://github.com/DeborahGaeb/WBA2SS18Gaeb/blob/master/pic/Bildschirmfoto%202018-04-21%20um%2012.56.06.png)
 
 ## Client
-Auf dem Client werden die Daten für Turnier, Prüfungen und Lehrgänge gespeichert. 
+Auf dem Client werden die Daten für Turnier, Prüfungen und Lehrgänge gespeichert. Bei den Prüfungen muss eine bestimmte Form der Ausschreibung vorliegen, diese wird von der FN bestimmt. 
