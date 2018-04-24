@@ -1,8 +1,0 @@
-# Openmape
-
-# Twitter
-
-# Instgramm
-
-# Facebook
-
