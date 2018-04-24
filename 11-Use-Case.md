@@ -1,8 +1,10 @@
-# Reitstall anmelden
+# Registrierung
 
-# Reiter anmelden 
 
-# Trainer
+
+## Reiter anmelden 
+
+## Trainer anmelden
 
 # Matching durchführen 
 
