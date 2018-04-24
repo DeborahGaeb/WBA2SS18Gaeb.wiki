@@ -24,6 +24,7 @@ Es gibt drei verschiedene Arten von Veranstaltungen. Es gibt Prüfungen, Turnier
  **Ressource**                                   | **Methode** | **Sematik**                                                     | **Content- Type (req)** | **Content- Type (res)** |
 |-------------------------------------------------|-------------|-----------------------------------------------------------------|-------------------------|-------------------------|
 | /Veranstalltung/*                               | GET         | listet alle Veranstaltungen aus                                 | text/plain              | application/json        |
+|/userReitstall/{id}/veranstalltungPrüfung/*     | POST        | anlegen einer neuen Veranstaltung (Prüfung)                     | application/json        | application/json        |
 | /userReitstall/{id}/veranstalltungPrüfung/*     | POST        | anlegen einer neuen Veranstaltung (Prüfung)                     | application/json        | application/json        |
 | /userReitstall/{id}/veranstalltungTurnier/*     | POST        | anlegen einer neuen Veranstaltung (Turnier)                     | application/json        | application/json        |
 | /userReitstall/{id}/veranstalltungLehrgang/*    | POST        | anlegen einer neuen Veranstaltung (Lehrgang)                    | application/json        | application/json        |
