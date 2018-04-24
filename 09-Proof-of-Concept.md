@@ -8,7 +8,7 @@ Openmap ist eine Openssorce Karte. In Horselife wird diese API genutzt, die Entf
 | Fail         | Entfernung kann nicht korrekt berechnet werden                                                                                                                    |
 | Fallback     | Als Alternative kann Google Maps genutzt werden. Oder die Funktion fliegt raus.                                                                                   |
 
-# Matchingalgrithmus 
+# Matchingalgorithmus
 Der Matchinalgorithmus ist wichtig für die Suche nach einem Reitstall, er sollte mindestens einen Stellplatz für das Pferd anzeigen. Aber auch die anderen Parameter sollten mit berücksichtigt werden. 
 
 | Kategorrie   | Definition                                                                                                                                                                                            |
