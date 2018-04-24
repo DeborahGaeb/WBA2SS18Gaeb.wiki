@@ -17,3 +17,22 @@ In Horselife gibt es drei verschiedene Arten von User, den [Reiter](https://gith
 | /userReittrainer/{id} | GET         | zurückgeben der Informationen über einen Trainer | application/json        | application/json        |
 | /userReittrainer/{id} | PUT         | aktualisieren eines Reittrainera                 | application/json        | application/json        |
 | /userReittrainer/{id} | DELETE      | löschen eines Trainers                           | application/json        | application/json        |
+
+# Veranstaltungen im Reitsport
+Es gibt drei verschiedene Arten von Veranstaltungen. Es gibt Prüfungen, Turnier und Lehrgänge, diese haben verschiedene Darstellungsformen und verschiedene Aufgaben. Um diese Form dazustellt wurde eine Ressource für jede Veranstalltungsart gewählt. 
+
+ **Ressource**                                   | **Methode** | **Sematik**                                                     | **Content- Type (req)** | **Content- Type (res)** |
+|-------------------------------------------------|-------------|-----------------------------------------------------------------|-------------------------|-------------------------|
+| /Veranstalltung/*                               | GET         | listet alle Veranstaltungen aus                                 | text/plain              | application/json        |
+| /userReitstall/{id}/veranstalltungPrüfung/*     | POST        | anlegen einer neuen Veranstaltung (Prüfung)                     | application/json        | application/json        |
+| /userReitstall/{id}/veranstalltungTurnier/*     | POST        | anlegen einer neuen Veranstaltung (Turnier)                     | application/json        | application/json        |
+| /userReitstall/{id}/veranstalltungLehrgang/*    | POST        | anlegen einer neuen Veranstaltung (Lehrgang)                    | application/json        | application/json        |
+| /userReitstall/{id}/veranstalltungPrüfung/{id}  | GET         | zurückgeben der Information über eine  Prüfung eines Reitstall  | application/json        | application/json        |
+| /userReitstall/{id}/veranstalltungPrüfung/{id}  | POST        | aktualisieren einer Prüfung in einem Reitstalls                 | application/json        | application/json        |
+| /userReitstall/{id}/veranstalltungPrüfung/{id}  | DELETE      | löschen einer Prüfung in einem Reitstalls                       | application/json        | application/json        |
+| /userReitstall/{id}/veranstalltungTurnier/{id}  | GET         | zurückgeben der Information über eine  Turnier eines Reitstall  | application/json        | application/json        |
+| /userReitstall/{id}/veranstalltungTurnier/{id}  | POST        | aktualisieren eines Turnier eines Reitstall                     | application/json        | application/json        |
+| /userReitstall/{id}/veranstalltungTurnier/{id}  | DELETE      | löschen der eines Turnier eines Reitstall                       | application/json        | application/json        |
+| /userReitstall/{id}/veranstalltungLehrgang/{id} | GET         | zurückgeben der Information über eine  Lehrgang eines Reitstall | application/json        | application/json        |
+| /userReitstall/{id}/veranstalltungLehrgang/{id} | POST        | aktualisieren eines Lehrgangs in einem Reitstalls               | application/json        | application/json        |
+| /userReitstall/{id}/veranstalltungLehrgang/{id} | DELETE      | löschen eines Lehrgangs in einem Reitstalls                     | application/json        | application/json        |
