@@ -37,3 +37,11 @@ Es gibt drei verschiedene Arten von Veranstaltungen. Es gibt Prüfungen, Turnier
 | /userReitstall/{id}/veranstalltungLehrgang/{id} | GET         | zurückgeben der Information über eine  Lehrgang eines Reitstall | application/json        | application/json        |
 | /userReitstall/{id}/veranstalltungLehrgang/{id} | POST        | aktualisieren eines Lehrgangs in einem Reitstalls               | application/json        | application/json        |
 | /userReitstall/{id}/veranstalltungLehrgang/{id} | DELETE      | löschen eines Lehrgangs in einem Reitstalls                     | application/json        | application/json        |
+
+#Matching
+Hier werden die zwei Ressourcen für die Matching Ressourcen. Die Matchings sind für die Trainer suche und die Reitstallsuche. 
+
+**Ressource**      | **Methode** | **Sematik**                                                                                | **Content- Type (req)** | **Content- Type (res)** |
+|--------------------|-------------|--------------------------------------------------------------------------------------------|-------------------------|-------------------------|
+| /matchingReitstall | POST        | sucht Übereinstimmungen zwischen der Wunschausstattung eines Reitstalls und der Realität.  | application/json        | application/json        |
+| /matchingTrainer   | POST        | sucht Übereinstimmungen zwischen der Wunschanforderungen eines Trainier und der Realität   | application/json        | application/json        |
