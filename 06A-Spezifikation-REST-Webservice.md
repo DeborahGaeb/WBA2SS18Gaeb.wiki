@@ -1,6 +1,8 @@
+# Rest Spezifikation User
 
+In Horselife gibt es drei verschiedene Arten von User, den [Reiter](https://github.com/DeborahGaeb/WBA2SS18Gaeb/wiki/07-Datenstruktur#reiter), den Trainer und den [Reitstall](https://github.com/DeborahGaeb/WBA2SS18Gaeb/wiki/07-Datenstruktur#reitstall). Alle drei Userarten haben verschiedene Merkmale, diese werden in Datenstruktur genauer definiert. 
 
-**Ressource**         | **Methode** | **Sematik**                                      | **Content- Type (req)** | **Content- Type (res)** |
+| **Ressource**         | **Methode** | **Sematik**                                      | **Content- Type (req)** | **Content- Type (res)** |
 |-----------------------|-------------|--------------------------------------------------|-------------------------|-------------------------|
 | /user/*               | GET         | listet alle Reiter, Reitställe und Trainer auf   | text/plain              | application/json        |
 | /userReiter/*         | POST        | anlegen es neuen Reiter                          | application/json        | application/json        |
