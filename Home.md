@@ -18,3 +18,5 @@ Prof. Dr. Kristian Fischer
 Corinna Klein 
 
 Mario Faske 
+
+![Horselife Logo](https://github.com/DeborahGaeb/WBA2SS18Gaeb/blob/master/pic/HorselifeLogo.jpg)
