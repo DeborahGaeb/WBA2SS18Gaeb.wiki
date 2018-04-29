@@ -1,5 +1,4 @@
 # Literaturverzeichnis 
-
 [1] Bundesamt für Sicherheit in der Informationstechnik. 2017. Digitale Gesellschaft. Cloud Computing Grundlagen. [Online] 2017. [Zitat vom: 18. 04. 2018.] https://www.bsi.bund.de/DE/Themen/DigitaleGesellschaft/CloudComputing/Grundlagen/Grundlagen_node.html
 
 [2] ProfitBricks GmbH. 2017. ProfitBricks The IaaS-Company . Was ist Software as a Service (SaaS)? [Online] 2017. [Zitat vom: 18. 04. 2018.] https://www.profitbricks.de/de/cloud-lexikon/saas/.
@@ -14,9 +13,9 @@
 
 [7] Deutsche Reiterliche Vereinigung FN, Longierabzeichen - Longieren lernen in kleinen Schritten., Reiterliche Vereinigung e. V., nach der APO 2014 https://github.com/DeborahGaeb/WBA2SS18Gaeb/blob/master/Merkblätter_Brochüren_der_Deutschen_Reiterlichenvereinigung/Broschuere_Longierabzeichen_2014.pdf
 
+# Bildverzeichnis externe Bilderquellen
+Hufeisen https://vignette.wikia.nocookie.net/howrsewiki/images/f/f9/Große_Challenge_Goldenes_Hufeisen.png/revision/latest?cb=20161003072518 Zugriff am 29.04.18
 
+Kleeblatt http://www.vom-alten-nierstal.de/assets/images/kleeblatt.png) Zugriff am 29.04.18
 
-# Bildverzeichnis
-[Hufeisen](https://vignette.wikia.nocookie.net/howrsewiki/images/f/f9/Große_Challenge_Goldenes_Hufeisen.png/revision/latest?cb=20161003072518) Zugriff am 29.04.18
-
-[Pferdekopf](http://pensionsstall-schwalbennest.de/wp-content/uploads/2014/05/Pferdekopf-e1399460456916-214x300.png)
+Pferdekopf http://pensionsstall-schwalbennest.de/wp-content/uploads/2014/05/Pferdekopf-e1399460456916-214x300.png Zugriff am 29.04.18
