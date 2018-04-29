@@ -13,7 +13,7 @@ Die Topics sind **Prüfungen** für Reitabzeichen, Longierabzeichen, Basispass P
 
 Diese Topics können nochmal unterteilt werden:
 
-**Turnier: **
+**Turnier:**
 * Turnierart WBO, LPO
 * Disziplin,
 * Leistungsklasse 
