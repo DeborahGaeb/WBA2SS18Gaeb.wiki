@@ -26,13 +26,28 @@ Es wurde sich für JSON entschieden, da JSON neben Arrays und seiner einfach Art
 Nachdem sich für JSON als das Format der Wahl entschieden wurde. Werden nun die Datenformate für den Reiter, den Reitstall und den Reittrainer erstellt. Neben diesen Usern, werden auch die Daten für Turniere, Prüfungen, Lehrgänge erstellt. Diese sind für das Abonnieren wichtig. 
 
 ## User
-Alle User haben einem Username, einer E-Mail-Adresse und einem Passwort, eine Namen . 
+Alle User haben einen Namen, einen Username, eine E-Mail-Adresse, ein Passwort und eine Adresse. 
 
-Auf dem Server werden die Daten der Reitställe und der Reiter gespeichert. Diese werden in einer Redis-Datenbank gespeichert. 
-
-## Reitstall
-Ein Reitstall hat verschiedene Parameter. Neben einer Adresse, einem Namen, einem Eigentümer, hat er auch 
+### Reitstall
+Ein Reitstall hat verschiedene Parameter. Neben den oben genannt Parameter, eine Telefon, einen Twitter-, Instagram-, Facebooklink, ein Haltungsform, Ausstattung, und ggf. freie Boxen. 
 ![Reitstall](https://github.com/DeborahGaeb/WBA2SS18Gaeb/blob/master/pic/DatenstrukturLReitstallJSONFormat.png)
 
-## Reiter
+### Reiter
+Ein Reiter hat eventuell ein Pferd, dieses hat ein Rasse, ein Alter, ein Geschlecht und eine Größe. 
 ![Datenstruktur Reiter](https://github.com/DeborahGaeb/WBA2SS18Gaeb/blob/master/pic/DatenstrukturReiterJSONFormat.png)
+
+### Reittrainer
+Der Reittrainer hat zusätzlich neben dem Reitstil und der Klasse bis wohin er trainiert, Turniererfahrungen und Platzierung, die Ausbildungsart und die Scheine und Zusatzqualifikationen, sowie die Unterrichtsfächer und die Arbeitskreis bestehend aus Wohnort und der Umkreis. 
+![Reittrainer](https://github.com/DeborahGaeb/WBA2SS18Gaeb/blob/master/pic/DatenstrukturTrainerJSONFormat.png)
+
+## Veranstaltungen 
+Jede hat einen Namen, eine Adresse und einen Veranstalter. Die Veranstaltung unterscheiden sich in Prüfung, Turnier und Lehrgang. 
+
+### Turnier 
+![Turnier nach WBO und LPO](https://github.com/DeborahGaeb/WBA2SS18Gaeb/blob/master/pic/DatenstrukturTurnierImJSONFormat.png)
+
+### Prüfung
+![Prüfung](https://github.com/DeborahGaeb/WBA2SS18Gaeb/blob/master/pic/DatenstrukturPrüfungenImJSONFormat.png)
+
+### Lehrgang 
+![Lehrgang](https://github.com/DeborahGaeb/WBA2SS18Gaeb/blob/master/pic/DatenstrukturLehrgangJSONFormat.png)
