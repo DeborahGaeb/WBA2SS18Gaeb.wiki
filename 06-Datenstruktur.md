@@ -1,21 +1,38 @@
+In diesem Kapitel wird die Werte für den Datenstruktur und die Datenstrukturen ermittelt.
 
-Für die Datenmodellierung wurde erstmal gesammelt, welche Daten für das Finden von einem Stall wichtig ist. Um keine dieser Daten zu vergessen, wurden in einer Mindmap gesammelt. Diese Daten wurden aus dem Vergleich von verschiedenen Webseiten Ställen gesammelt und den im Basispass Pferdkunde erworbenen Kenntnissen ermittelt. 
+# Analyse der Daten für die Datenmodellierung
+Für die Datenmodellierung wurde erstmal gesammelt, welche Daten für das finden von einem Stall wichtig ist. Um keine dieser Daten zu vergessen, wurden in einer Mindmap gesammelt. Diese Daten wurden aus dem Vergleich von verschiedenen Webseiten Ställen gesammelt und den im Basispass Pferdkunde erworbenen Kenntnissen ermittelt. 
 
 ![Mindmap Datenstruktur](https://github.com/DeborahGaeb/WBA2SS18Gaeb/blob/master/pic/MindmapHorselife.png)
 
-## Datenformat
-Das Datenformat ist JSON. JSON ist für JavaScript konzipiert und fügt sich deshalb in Node.JS gut ein.
+Nachdem der Reitstall, Reiter und Reittrainer ermittelt wurden, werden nun die wichtigsten Daten für die Verschiedenen Veranstaltung ermittelt. Dabei ist zu beachten, dass bei Turnieren, bestimmte Daten und Information von der Reiterlichen Vereinigung vorgegeben werden. Um sich eine Übersicht zu verschaffen wurde das ganze in einem zweiten Mindmap erstellt. 
 
-Im zweiten Schritt wurden die aus der oben erhobenen Daten mehrere verschiedene JSON-Objekte erstellt. Alle User in diesem System bestehen aus einem Username, einer E-Mail-Adresse und einem Passwort. 
+![Mindmap Veranstalltung](https://github.com/DeborahGaeb/WBA2SS18Gaeb/blob/master/pic/HorselifeVeranstalltungen.png)
 
-## Server
+# Datenformat
+Bei den Datenformaten wird zwischen den zwei geläufigen JavaScript Object Notation (JSON) und Extensible Markup Language (XML) entschieden. JSON und der XML haben beide den Vorteil, das sie selbstbeschreibend und somit für den Menschen lesbar ist. Beide können mit einem HTTP- Request geholt werden, welches bei diesem Server funktioniert. 
+
+## Extensible Markup Language (XML)
+XML ist eine hierarchisch, strukturierte Auszeichnungsspache, welche Plattformunabhängig kompatibel ist. Es kann zwischen verschiedenen Sprachen und Systemen konvertiert werden. Einer, der für dieses Projekt wichtigsten Nachteil ist das XML keine Arrays lesen und schreiben kann. Diese sind in diesem Projekt, jedoch sehr wichtig. Ein Reitstall kann mehrere freie Boxen haben oder auch mehrer Hallen, RoundPans, Plätze und Außenanlagen haben. Auch Reiter können mehrere Pferde haben.
+
+## JavaScript Object Notation (JSON)
+JSON ist ein kompaktes Datenformat zum Austausch zwischen zwei Anwendungen. JSON ist für JavaScript konzipiert und fügt sich deshalb in Node.JS gut ein. 
+JSON ist ein einfach umsetzbares Format, welches Array nutzen kann. Deshalb ist die Nutzung von Array sehr wichtig. Desweitern ist JSON schnell zu lesen und zu schreiben. 
+
+## Entscheidung 
+Es wurde sich für JSON entschieden, da JSON neben Arrays und seiner einfach Art zu lesen und schreiben in diesem Projekt viele Vorteile bietet. Server und Client werden beide in NodeJS geschrieben. Dieses hat den Vorteil, beide Kompontenten in der gleichen Sprache sind und Problemlos geparst werden können. Auch das Schreiben in die Datenbank Redis funktioniert über JSON besser, genau wie die Nutzung in die Matching Algorithmen. 
+ 
+# Erstellung der JSON- Objekte
+Nachdem sich für JSON als das Format der Wahl entschieden wurde. Werden nun die Datenformate für den Reiter, den Reitstall und den Reittrainer erstellt. Neben diesen Usern, werden auch die Daten für Turniere, Prüfungen, Lehrgänge erstellt. Diese sind für das Abonnieren wichtig. 
+
+## User
+Alle User haben einem Username, einer E-Mail-Adresse und einem Passwort, eine Namen . 
+
 Auf dem Server werden die Daten der Reitställe und der Reiter gespeichert. Diese werden in einer Redis-Datenbank gespeichert. 
 
-### Reitstall
-![Reitstall](https://github.com/DeborahGaeb/WBA2SS18Gaeb/blob/master/pic/Bildschirmfoto%202018-04-21%20um%2012.56.34.png?raw=true)
+## Reitstall
+Ein Reitstall hat verschiedene Parameter. Neben einer Adresse, einem Namen, einem Eigentümer, hat er auch 
+![Reitstall](https://github.com/DeborahGaeb/WBA2SS18Gaeb/blob/master/pic/DatenstrukturLReitstallJSONFormat.png)
 
-### Reiter
-![Datenstruktur Reiter](https://github.com/DeborahGaeb/WBA2SS18Gaeb/blob/master/pic/Bildschirmfoto%202018-04-21%20um%2012.56.06.png)
-
-## Client
-Auf dem Client werden die Daten für Turnier, Prüfungen und Lehrgänge gespeichert. Bei den Prüfungen muss eine bestimmte Form der Ausschreibung vorliegen, diese wird von der FN bestimmt. 
+## Reiter
+![Datenstruktur Reiter](https://github.com/DeborahGaeb/WBA2SS18Gaeb/blob/master/pic/DatenstrukturReiterJSONFormat.png)
