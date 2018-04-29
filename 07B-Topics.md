@@ -9,11 +9,11 @@ Es gibt in dem System Horselife die Herausgeber Reitstall, Reittrainer und Reitv
 Die Abonnenten sind die Reiter, aber auch Reitstall, Reittrainer und Reitvereine, die können die Informationen an ihre Schüler oder Einsteller weitergeben, die diese Anwendung nicht nutzen. 
 
 # Topic 
-Die Topics sind Prüfungen für Reitabzeichen, Longierabzeichen, Basispass Pferdekunde, Fahrabzeichen etc.; Turniere nach der WBO und der LPO, diese Umfassen von den lustigen Reitwettbewerben über Führzügelwettbewerbe bis hin zu Dressur und Springprüfungen der Klasse S; und Lehrgänge wie Sitzschule, Ferienkurse oder Disziplinspezifische Prüfungen. 
+Die Topics sind **Prüfungen** für Reitabzeichen, Longierabzeichen, Basispass Pferdekunde, Fahrabzeichen etc.; **Turniere** nach der WBO und der LPO, diese Umfassen von den lustigen Reitwettbewerben über Führzügelwettbewerbe bis hin zu Dressur und Springprüfungen der Klasse S; und **Lehrgänge** wie Sitzschule, Ferienkurse oder Disziplinspezifische Prüfungen. 
 
 Diese Topics können nochmal unterteilt werden:
 
-Turnier: 
+**Turnier: **
 * Turnierart WBO, LPO
 * Disziplin,
 * Leistungsklasse 
@@ -21,12 +21,12 @@ Turnier:
 * eingeladene Vereine 
 * Veranstalter
 
-Prüfungen
+**Prüfungen:**
 * Prüfungsart/ Name
 * Datum 
 * Preis
 
-Lehrgang
+**Lehrgang:**
 * Leistungsniveau,
 * Schwerpunkte, 
 * Interessen 
