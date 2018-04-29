@@ -10,3 +10,26 @@ Die Abonnenten sind die Reiter, aber auch Reitstall, Reittrainer und Reitvereine
 
 # Topic 
 Die Topics sind Prüfungen für Reitabzeichen, Longierabzeichen, Basispass Pferdekunde, Fahrabzeichen etc.; Turniere nach der WBO und der LPO, diese Umfassen von den lustigen Reitwettbewerben über Führzügelwettbewerbe bis hin zu Dressur und Springprüfungen der Klasse S; und Lehrgänge wie Sitzschule, Ferienkurse oder Disziplinspezifische Prüfungen. 
+
+Diese Topics können nochmal unterteilt werden:
+
+Turnier: 
+* Turnierart WBO, LPO
+* Disziplin,
+* Leistungsklasse 
+* Schwierigkeitsgrad 
+* eingeladene Vereine 
+* Veranstalter
+
+Prüfungen
+* Prüfungsart/ Name
+* Datum 
+* Preis
+
+Lehrgang
+* Leistungsniveau,
+* Schwerpunkte, 
+* Interessen 
+* Veranstalter
+* Zeitraum
+* Kosten
