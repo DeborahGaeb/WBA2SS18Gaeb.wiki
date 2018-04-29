@@ -46,7 +46,7 @@ Hier werden die zwei Ressourcen für die Matching Ressourcen. Die Matchings sind
 | /matchingReitstall | POST        | sucht Übereinstimmungen zwischen der Wunschausstattung eines Reitstalls und der Realität.  | application/json        | application/json        |
 | /matchingTrainer   | POST        | sucht Übereinstimmungen zwischen der Wunschanforderungen eines Trainier und der Realität   | application/json        | application/json        |
 
-# Mögliche HTTP-Status Codes für dieses
+# HTTP-Status Codes für dieses Projekt
 
 |GET|PUT|POST|DELETE|
 |----|----|----|-----|
