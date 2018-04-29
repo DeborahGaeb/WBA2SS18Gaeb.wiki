@@ -14,3 +14,9 @@
 
 [7] Deutsche Reiterliche Vereinigung FN, Longierabzeichen - Longieren lernen in kleinen Schritten., Reiterliche Vereinigung e. V., nach der APO 2014 https://github.com/DeborahGaeb/WBA2SS18Gaeb/blob/master/Merkblätter_Brochüren_der_Deutschen_Reiterlichenvereinigung/Broschuere_Longierabzeichen_2014.pdf
 
+
+
+# Bildverzeichnis
+[Hufeisen](https://vignette.wikia.nocookie.net/howrsewiki/images/f/f9/Große_Challenge_Goldenes_Hufeisen.png/revision/latest?cb=20161003072518) Zugriff am 29.04.18
+
+[Pferdekopf](http://pensionsstall-schwalbennest.de/wp-content/uploads/2014/05/Pferdekopf-e1399460456916-214x300.png)
