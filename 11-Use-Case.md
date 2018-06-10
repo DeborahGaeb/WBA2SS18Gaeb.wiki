@@ -53,3 +53,18 @@ Die User sollen sich registrieren, für jeden User steht ein individuelles Regis
 |                       | 5. Scorewerte werden sortiert und ausgegeben                                           |
 
 ## Matching Trainer
+| USE CASE  ID          | 4 - Matching Tainier                                             |
+|-----------------------|------------------------------------------------------------------|
+| Primare Actor         | Reiter                                                           |
+| Goal in Context       | Reiter will einen Reitstall finden                               |
+| Scope                 | Server von Horselife                                             |
+| Preconditions         | Der User (Reiter) will einen guten Reitlehrer/ Trainer.l finden. |
+| Success End Condition | Der User findet einige gute Reitlehrer/ Trainer.                 |
+| Failed End Condition  | User findet nichts                                               |
+| Scondary Actors       | Reitlehrer, Reitträiner                                          |
+| Trigger               | Der User sucht einen passenden Trainer oder einen Reitlehrer.    |
+| Desscription          | 1. User loggt sich ein                                           |
+|                       | 2. Der User gibt die Parameter für seine Suche an.               |
+|                       | 3. Parameter werden mit den Daten in der Datenbank abgeglichen   |
+|                       | 4. Scorewert wird mit der Former berechnet                       |
+|                       | 5. Scorewerte werden sortiert und ausgegeben                     |
