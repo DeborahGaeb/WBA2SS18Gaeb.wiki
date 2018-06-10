@@ -1,8 +1,8 @@
 # Registrierung
-
-
+Die User sollen sich registrieren, für jeden User steht ein individuelles Registrierungsformular zu Verfügung. Jeder User hat seine eigenen wichtige Parameter. Exemplarisch werden hier der Reiter und der Reitställen genommen.
 
 ## Reiter anmelden 
+
 | USE CASE  ID          | 1 - Reiter registriert sich                                                                   |
 |-----------------------|-----------------------------------------------------------------------------------------------|
 | Primare Actor         | Reiter                                                                                        |
@@ -16,7 +16,7 @@
 | Desscription          | 1. Der User wählt den User Reiter aus.                                                        |
 |                       | 2. Der User gibt seine privaten Daten.                                                        |
 |                       | 3. Der User sendet die Daten an den Server.                                                   |
-## Trainer anmelden
+
 
 ## Reitstall registrieren
 | USE CASE  ID          | 2 - Reitstall registriert sich                                                          |
@@ -36,5 +36,20 @@
 # Matching durchführen 
 
 ## Matching Reitstall
+| USE CASE  ID          | 3 - Matching Reitstall                                                                 |
+|-----------------------|----------------------------------------------------------------------------------------|
+| Primare Actor         | Reiter                                                                                 |
+| Goal in Context       | Reiter will einen Reitstall finden                                                     |
+| Scope                 | Server von Horselife                                                                   |
+| Preconditions         | Der User (Reiter) will einen neuen Reitstall finden.                                   |
+| Success End Condition | Der User findet einige gute Ställe                                                     |
+| Failed End Condition  | User findet nichts                                                                     |
+| Scondary Actors       | Reitställe                                                                             |
+| Trigger               | Der User möchte sich auf Horselife registrieren, da er sich besser präsentieren will.  |
+| Desscription          | 1. User loggt sich ein                                                                 |
+|                       | 2. Der User gibt die Parameter für seine Suche an                                      |
+|                       | 3. Parameter werden mit den Daten in der Datenbank abgeglichen                         |
+|                       | 4. Scorewert wird mit der Former berechnet                                             |
+|                       | 5. Scorewerte werden sortiert und ausgegeben                                           |
 
 ## Matching Trainer
