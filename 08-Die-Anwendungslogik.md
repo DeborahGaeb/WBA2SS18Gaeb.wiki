@@ -3,7 +3,7 @@ Die Anwendungslogik beschreibt die konkrete Verknüpfung von Bausteinen zu einer
 ## Server - Anwendungslogik
 Die Anwendungslogik auf dem Server ist ein Matching Algorithmus. Die Logik auf dem Server überprüft als erstes, ob das Pferd überhaupt auf dem Hof gehalten werden kann, dieses hängt mit dem Geschlecht (Stute, Wallach oder Hengst), der Pferdegröße und Haltungsform. Sollte die Suche erfolgreich sein, werden danach die Wünsche des Users mit dem Angaben der Reiterhöfe Abgeglichen. 
 
-![Formal für den Matching Algorithmus ](https://github.com/DeborahGaeb/WBA2SS18Gaeb/blob/master/pic/Formel_Matisch.png)
+![Formal für den Matching Algorithmus ](https://github.com/DeborahGaeb/WBA2SS18Gaeb/blob/master/pic/Formel_Matching.png)
 
 Um die Minimale Boxengröße zu berechnen ist die Widerisshöhe des Pferdes wichtig.![Berechnung für die minimale Boxengröße in der Pferdehaltung[[4 Seite 39]](https://github.com/DeborahGaeb/WBA2SS18Gaeb/wiki/Literaturverzeichnis)](https://github.com/DeborahGaeb/WBA2SS18Gaeb/blob/master/pic/Minimale_Boxengröße.png?raw=true)
 
@@ -87,4 +87,3 @@ Kurz gesagt der Leistungsklassen- und Prüfungsrechner berechnet: Aus den Angabe
 9. Das Erweiterte polizeiliche Führungszeugnis darf nicht älter als 6 Monate sein. Und der Erste Hilfe Kurs nicht älter als 2 Jahre. 
 
 ![Übersicht der Prüfungen, Abzeichen, Pässe und Leistungsklassen](https://github.com/DeborahGaeb/WBA2SS18Gaeb/blob/master/pic/AbzeichenLeistungsklassenTrainer_ersterEntwurf.jpg)
-
