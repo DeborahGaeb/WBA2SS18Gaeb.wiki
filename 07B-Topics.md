@@ -8,9 +8,7 @@ Damit der Abonnent nicht von Nachrichten überflutet werden, soll die Abos einze
 
 # Publish/ Subscribe
 ![Publish Subscribe](https://github.com/DeborahGaeb/WBA2SS18Gaeb/blob/master/pic/Publisch%20Subscribe.png)
-Es gibt in dem System Horselife die Herausgeber Reitstall, Reittrainer und Reitverein. Diese haben das Recht die Veranstaltungen zu posten. 
-
-Die Abonnenten sind die Reiter, aber auch Reitstall, Reittrainer und Reitvereine, die können die Informationen an ihre Schüler oder Einsteller weitergeben, die diese Anwendung nicht nutzen. 
+Es gibt in dem System Horselife die Herausgeber Reitstall, Reittrainer und Reitverein. Diese haben das Recht die verschiedenen Veranstaltungsarten zu posten. Die Abonnenten sind die Reiter, aber auch Reitstall, Reittrainer und Reitvereine, die können die Informationen an ihre Schüler oder Einsteller weitergeben, die diese Anwendung nicht nutzen. 
 
 Damit der Abonnent nicht von Nachrichten überflutet werden, soll die Abos einzeln und Interessen spezifisch abgeschlossen werden. 
 
