@@ -9,7 +9,7 @@ _Ein Reitstall kann einer Reitlehrerin gehören._
 _Ein Reitstall kann einem Reitverein direkt angeschlossen sein._  
 _Ein Reitstall gehört einem Reitverein._   
 
-**Damit der Abonnent nicht von Nachrichten überflutet wird, soll die Abos einzeln und Interessen spezifisch abgeschlossen werden. **
+**Damit der Abonnent nicht von Nachrichten überflutet wird, soll die Abos einzeln und Interessen spezifisch abgeschlossen werden.**
 
 # Publish/ Subscribe
 ![Publish Subscribe](https://github.com/DeborahGaeb/WBA2SS18Gaeb/blob/master/pic/Publisch%20Subscribe.png)
