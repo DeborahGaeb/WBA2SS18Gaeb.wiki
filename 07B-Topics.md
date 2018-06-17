@@ -6,7 +6,9 @@ Alle Stakeholder vereint im Reitsport eins, **sie sind alle Reiter.** Alle Reite
 
 **Beispiel**
 _Ein Reitstall kann einer Reitlehrerin gehören. 
+
 Ein Reitstall kann einem Reitverein direkt angeschlossen sein.
+
 Ein Reitstall gehört einem Reitverein._ 
 
 **Damit der Abonnent nicht von Nachrichten überflutet wird, soll die Abos einzeln und Interessen spezifisch abgeschlossen werden. **
