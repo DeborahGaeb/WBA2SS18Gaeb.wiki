@@ -9,5 +9,5 @@ Es wurden die folgenden 5 Domänen ermittelt:
 ![Domänen Modell Reitsport](https://github.com/DeborahGaeb/WBA2SS18Gaeb/blob/master/pic/Domänenmodel_Pferde_Reitsport.jpg)
 
 # Concept Map
-Aus dieser Recherche wurde eine Concept Map. Bei der Concept Map fiel auf, dass die Stakeholder über die Ereignisse mit einandern verbunden und von einander abhängig sind. 
+Aus dem Domänen Model wurde dann die Concept Map erstellt. Bei der Concept Map fiel auf. In der Concept Map fiel auf, dass es Personen, Tiere (Pferde), Dienstleistungen und Gegenstände gibt. Diese sind mit einander vernetzt.
 ![Concept Mao Reiten ](https://github.com/DeborahGaeb/WBA2SS18Gaeb/blob/master/pic/ConceptMapReiten.jpg)
