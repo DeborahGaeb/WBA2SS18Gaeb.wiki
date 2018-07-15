@@ -1,7 +1,0 @@
-# Openmap
-
-# Facbebook
-
-# Twitter
-
-# Instgramm
