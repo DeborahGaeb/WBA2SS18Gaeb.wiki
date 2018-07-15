@@ -13,14 +13,14 @@ Nachdem der Reitstall, Reiter und Reittrainer ermittelt wurden, werden nun die w
 Bei den Datenformaten wird zwischen den zwei geläufigen JavaScript Object Notation (JSON) und Extensible Markup Language (XML) entschieden. JSON und der XML haben beide den Vorteil, das sie selbstbeschreibend und somit für den Menschen lesbar ist. Beide können mit einem HTTP- Request geholt werden, welches bei diesem Server funktioniert. 
 
 ## Extensible Markup Language (XML)
-XML ist eine hierarchisch, strukturierte Auszeichnungsspache, welche Plattformunabhängig kompatibel ist. Es kann zwischen verschiedenen Sprachen und Systemen konvertiert werden. Einer, der für dieses Projekt wichtigsten Nachteil ist das XML keine Arrays lesen und schreiben kann. Diese sind in diesem Projekt, jedoch sehr wichtig. Ein Reitstall kann mehrere freie Boxen haben oder auch mehrer Hallen, RoundPans, Plätze und Außenanlagen haben. Auch Reiter können mehrere Pferde haben.
+XML ist eine hierarchisch, strukturierte Auszeichnungsspache, welche Plattformunabhängig kompatibel ist. Es kann zwischen verschiedenen Sprachen und Systemen konvertiert werden. Diese sind in diesem Projekt, jedoch sehr wichtig. Ein Reitstall kann mehrere freie Boxen haben oder auch mehrer Hallen, RoundPans, Plätze und Außenanlagen haben. Auch Reiter können mehrere Pferde haben.
 
 ## JavaScript Object Notation (JSON)
 JSON ist ein kompaktes Datenformat zum Austausch zwischen zwei Anwendungen. JSON ist für JavaScript konzipiert und fügt sich deshalb in Node.JS gut ein. 
-JSON ist ein einfach umsetzbares Format, welches Array nutzen kann. Deshalb ist die Nutzung von Array sehr wichtig. Desweitern ist JSON schnell zu lesen und zu schreiben. 
+JSON ist ein einfach umsetzbares Format, welches Arrays nutzen kann. Desweitern ist JSON schnell zu lesen und zu schreiben. 
 
 ## Entscheidung 
-Es wurde sich für JSON entschieden, da JSON neben Arrays und seiner einfach Art zu lesen und schreiben in diesem Projekt viele Vorteile bietet. Server und Client werden beide in NodeJS geschrieben. Dieses hat den Vorteil, beide Kompontenten in der gleichen Sprache sind und Problemlos geparst werden können. Auch das Schreiben in die Datenbank Redis funktioniert über JSON besser, genau wie die Nutzung in die Matching Algorithmen. 
+Es wurde sich für JSON entschieden, da eine JSON- Datei leichter zu lesen und schreiben, als die komplexen in diesem Projekt viele Vorteile bietet. Server und Client werden beide in NodeJS geschrieben. Dieses hat den Vorteil, beide Kompontenten in der gleichen Sprache sind und Problemlos geparst werden können. Auch das Schreiben in die Datenbank Redis funktioniert über JSON besser, genau wie die Nutzung in die Matching Algorithmen. 
  
 # Erstellung der JSON- Objekte
 Nachdem sich für JSON als das Format der Wahl entschieden wurde. Werden nun die Datenformate für den Reiter, den Reitstall und den Reittrainer erstellt. Neben diesen Usern, werden auch die Daten für Turniere, Prüfungen, Lehrgänge erstellt. Diese sind für das Abonnieren wichtig. 
@@ -51,3 +51,6 @@ Jede hat einen Namen, eine Adresse und einen Veranstalter. Die Veranstaltung unt
 
 ### Lehrgang 
 ![Lehrgang](https://github.com/DeborahGaeb/WBA2SS18Gaeb/blob/master/pic/DatenstrukturLehrgangJSONFormat.png)
+
+## Ergebnis und Änderungen im System
+In diesem Projekt wurden nur Reiter und der Reitstall umgesetzt. Es wurden außerdem das Pferd des Reiters und die freien Boxen in eigene JSON-Formate geschrieben. Die freien Boxen und die Pferde sollen somit eigene Ressourcen werden, dadurch soll das handeln mit im Matching-Algoritmus vereinfacht werden. Bei beim Lehrgang wurde einige Werte nicht übernommen. Dieses ist der knappen Zeit geschuldet.  
