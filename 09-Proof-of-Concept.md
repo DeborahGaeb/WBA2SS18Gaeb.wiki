@@ -1,12 +1,12 @@
-# Openmap
-Openmap ist eine Openssorce Karte. In Horselife wird diese API genutzt, die Entfernung zwischen dem Wohnort des Reiters und dem Stall zu berechnen. 
+# Google Maps API Matrix 
+Google Maps API Matrix ist eine Google Maps Tool. In Horselife wird diese API genutzt, die Entfernung zwischen dem Wohnort des Reiters und dem Stall zu berechnen. 
 
 | Kategorrie   | Definition                                                                                                                                                        |
 |--------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Beschreibung | Openmaps soll genutzt werden, um die Entfernung zwischen dem Wohnort des Reiters und des Reitstalls zu berechnen. Außerdem wird der Umkreis der Trainer berechnet |
+| Beschreibung | Google Maps API Matrix soll genutzt werden, um die Entfernung zwischen dem Wohnort des Reiters und des Reitstalls zu berechnen. Außerdem wird der Umkreis der Trainer berechnet |
 | Exit         | Entfernung wird korrekt berechnetet.                                                                                                                              |
-| Fail         | Entfernung kann nicht korrekt berechnet werden                                                                                                                    |
-| Fallback     | Als Alternative kann Google Maps genutzt werden. Oder die Funktion fliegt raus.                                                                                   |
+| Fail         | Entfernung kann nicht korrekt berechnet werden.                                                                                                                    |
+| Fallback     | Als Alternative werden Städte mit einander vergleichen. Diese ist zwar nicht so genau wie Google Matrix aber als Alternative für dieses Projekt ok. |
 
 # Matchingalgorithmus
 Der Matchinalgorithmus ist wichtig für die Suche nach einem Reitstall, er sollte mindestens einen Stellplatz für das Pferd anzeigen. Aber auch die anderen Parameter sollten mit berücksichtigt werden. 
