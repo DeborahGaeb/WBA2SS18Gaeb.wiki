@@ -12,6 +12,7 @@
 * mit dem Befehl `sumo make install` wird die Datenbank installiert.
 * mit den Befehl `make test` kann der Erfolg überprüft werden.
 * starten Sie nun den Server der Datenbank entweder im Ordner manuell oder durch `sudo apt-get install redis-server `
+* starten Sie nun den Client.
 
 ### Anwendung Node
 * öffnen Sie ein weiteres Terminal und gehen in mit `cd` und dem Pfand in den Ordner `IHRPFAD/WBA2SS18Gaeb/WBA2SS18Gaeb/Horselife/client`
