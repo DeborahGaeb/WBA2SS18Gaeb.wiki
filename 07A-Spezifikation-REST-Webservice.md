@@ -3,7 +3,7 @@
 In Horselife gibt es drei verschiedene Arten von User, den [Reiter](https://github.com/DeborahGaeb/WBA2SS18Gaeb/wiki/07-Datenstruktur#reiter), den Trainer und den [Reitstall](https://github.com/DeborahGaeb/WBA2SS18Gaeb/wiki/07-Datenstruktur#reitstall). 
 Es wurden aktuell für dieses Projekt nur den Reiter und den Reitstall mit einen freien Boxen und die Pferde des Reiters umgesetzt. Es wurde aus kosmetischen Gründung das Wort "user" vor dem Reitstall und dem Reiter entfernt. 
 
-| **Ressource**                     | **Methode **| **Sematik **                                        | **Content- Type Request** | **Content- Type  Response** |
+| **Ressource**                     | **Methode**| **Semantik**                                        | **Content- Type Request** | **Content- Type  Response** |
 |-------------------------------|---------|-------------------------------------------------|----------------------|------------------------|
 | /reiter                       | GET     | zeigt alle Reiter an                            | application/json     | application/json       |
 | /reiter                       | POST    | erstellt einen Reiter                           | application/json     | application/json       |
