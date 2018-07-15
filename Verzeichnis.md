@@ -13,9 +13,15 @@
 
 [7] Deutsche Reiterliche Vereinigung FN, Longierabzeichen - Longieren lernen in kleinen Schritten., Reiterliche Vereinigung e. V., nach der APO 2014 https://github.com/DeborahGaeb/WBA2SS18Gaeb/blob/master/Merkblätter_Brochüren_der_Deutschen_Reiterlichenvereinigung/Broschuere_Longierabzeichen_2014.pdf
 
+[8] https://www.oio.de/public/xml/rest-webservices.html
+
+[9] https://www.johner-institut.de/blog/systems-engineering/schichtenarchitektur/
+
 # Bildverzeichnis externe Bilderquellen
 Hufeisen https://vignette.wikia.nocookie.net/howrsewiki/images/f/f9/Große_Challenge_Goldenes_Hufeisen.png/revision/latest?cb=20161003072518 Zugriff am 29.04.18
 
 Kleeblatt http://www.vom-alten-nierstal.de/assets/images/kleeblatt.png) Zugriff am 29.04.18
 
 Pferdekopf http://pensionsstall-schwalbennest.de/wp-content/uploads/2014/05/Pferdekopf-e1399460456916-214x300.png Zugriff am 29.04.18
+
+Schichtarichitektur https://www.johner-institut.de/blog/wp-content/uploads/2013/04/Schichtenarchitektur.jpg
