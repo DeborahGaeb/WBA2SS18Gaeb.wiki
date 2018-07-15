@@ -1,4 +1,3 @@
-#Concept Map
 Die Concept Map beschreibt aus welche Domänen das System besteht. Bei dieser Concept Map fiel auf, dass die Stakeholder sich ähnliche sind. Alle Stakeholder reiten, sie teilen dieses sich Hobby oder haben es sich zum Beruf gemacht. Alle Reiter haben ein Pferd oder haben "Zugriff" auf ein Pferd, das sie Bewegen können (Pferd Eltern, des Kindes, Verwandtschaft, Freunde, Reitbeteiligung) oder mit welchen sie auf Turnieren oder bei Prüfungen starten können. 
 
 Bei der Recherche wurden die folgenden 5 Domänen ermittelt: 
